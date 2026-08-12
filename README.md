@@ -1,5 +1,7 @@
 live link : https://skillpath-anshumancdx.framer.website/
 
+you can also check https://waricrew-oa.vercel.app/ (recommended ) the reason is am new to framer and some layout issues are there in framer which will take time for me to figure out however the code is exactly the same at both places i deployed the same code here and it works perfect here.
+
 # Skillpath — Framer Assignment
 
 Landing page for a fictional learning platform built in Framer.
@@ -36,3 +38,5 @@ The part I spent the most time on was getting the Code Component sizing and resp
 With two more days, I'd improve the visual system further, especially the mobile spacing and some of the loading/error states. I'd also add better accessibility around the interactive controls and test the component more systematically against different API failure combinations.
 
 I'm reasonably happy with the functionality, but I think the visual polish could still be pushed further.
+
+all commits are generated using [slothcommit](https://www.npmjs.com/package/slothcommit)
