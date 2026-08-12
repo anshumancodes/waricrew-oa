@@ -195,26 +195,40 @@ export default function CourseSection({
   if (error) {
     return (
       <section style={styles.section}>
-        <div style={styles.errorBox}>
-          <div style={styles.errorIcon}>!</div>
+        <div style={styles.header}>
+          <div>
+            <div style={styles.eyebrow}>SKILLPATH</div>
+            <h2 style={styles.heading}>Explore courses</h2>
+          </div>
+        </div>
 
-          <h3 style={styles.errorTitle}>Couldn't load courses</h3>
-
-          <p style={styles.errorText}>
-            The course service isn't responding right now.
-          </p>
-
-          <button
-            onClick={loadData}
+        <ResponsiveGrid>
+          <div
             style={{
-              ...styles.retryButton,
-              background: accentColor,
-              borderRadius: cardRadius,
+              ...styles.errorBox,
+              gridColumn: "1 / -1",
             }}
           >
-            Try again
-          </button>
-        </div>
+            <div style={styles.errorIcon}>!</div>
+
+            <h3 style={styles.errorTitle}>Couldn't load courses</h3>
+
+            <p style={styles.errorText}>
+              The course service isn't responding right now.
+            </p>
+
+            <button
+              onClick={loadData}
+              style={{
+                ...styles.retryButton,
+                background: accentColor,
+                borderRadius: cardRadius,
+              }}
+            >
+              Try again
+            </button>
+          </div>
+        </ResponsiveGrid>
       </section>
     );
   }
@@ -223,24 +237,38 @@ export default function CourseSection({
   if (courses.length === 0) {
     return (
       <section style={styles.section}>
-        <div style={styles.emptyBox}>
-          <h3 style={styles.emptyTitle}>No courses available</h3>
+        <div style={styles.header}>
+          <div>
+            <div style={styles.eyebrow}>SKILLPATH</div>
+            <h2 style={styles.heading}>Explore courses</h2>
+          </div>
+        </div>
 
-          <p style={styles.emptyText}>
-            There aren't any courses available right now.
-          </p>
-
-          <button
-            onClick={loadData}
+        <ResponsiveGrid>
+          <div
             style={{
-              ...styles.retryButton,
-              background: accentColor,
-              borderRadius: cardRadius,
+              ...styles.emptyBox,
+              gridColumn: "1 / -1",
             }}
           >
-            Refresh
-          </button>
-        </div>
+            <h3 style={styles.emptyTitle}>No courses available</h3>
+
+            <p style={styles.emptyText}>
+              There aren't any courses available right now.
+            </p>
+
+            <button
+              onClick={loadData}
+              style={{
+                ...styles.retryButton,
+                background: accentColor,
+                borderRadius: cardRadius,
+              }}
+            >
+              Refresh
+            </button>
+          </div>
+        </ResponsiveGrid>
       </section>
     );
   }
